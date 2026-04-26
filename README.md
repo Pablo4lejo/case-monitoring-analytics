@@ -62,7 +62,7 @@ The Power BI dashboard provides a structured view of case management performance
 - Closure rate and median resolution time  
 - Distribution by channel, role, territory, gender, and age  
 
-![Dashboard Overview](../assets/dashboard_overview.jpg)
+![Dashboard Overview](./assets/dashboard_overview.jpg)
 ---
 
 ### Key Insights
